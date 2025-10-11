@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laiv.erse - Video Editing Samples</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 15px 20px 15px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #fff;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1rem;
+            color: #fff;
+            line-height: 1.5;
+        }
+
+        header p a {
+            color: #fff;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        .videos {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        .video-card {
+            background: rgba(255,255,255,0.95);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+
+        .video-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+        }
+
+        video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .video-info {
+            padding: 12px 15px;
+        }
+
+        .video-info h3 {
+            font-size: 1rem;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        .video-info p {
+            font-size: 0.85rem;
+            color: #555;
+        }
+
+        /* DM button for more aesthetic touch */
+        .dm-button {
+            display: inline-block;
+            margin-top: 10px;
+            background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+            color: #fff;
+            padding: 8px 15px;
+            border-radius: 25px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .dm-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Many more edits message */
+        .more-edits {
+            text-align: center;
+            background: rgba(255,255,255,0.9);
+            margin: 20px auto;
+            padding: 15px 20px;
+            border-radius: 20px;
+            max-width: 400px;
+            font-size: 0.95rem;
+            color: #555;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .more-edits:hover {
+            transform: scale(1.02);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+            color: #fff;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        /* Small devices */
+        @media (max-width: 400px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 0.95rem;
+            }
+
+            .video-info h3 {
+                font-size: 0.95rem;
+            }
+
+            .video-info p {
+                font-size: 0.8rem;
+            }
+
+            .dm-button {
+                padding: 6px 12px;
+                font-size: 0.85rem;
+            }
+
+            .more-edits {
+                font-size: 0.85rem;
+                padding: 12px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Laiv.erse</h1>
+        <p>DM on Instagram <a href="https://www.instagram.com/laiv.erse/" target="_blank">@laiv.erse</a> for more editing!</p>
+    </header>
+
+    <section class="videos">
+        <!-- Video Sample 1 -->
+        <div class="video-card">
+            <video controls>
+                <source src="@rozina18._.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+            <div class="video-info">
+                <h3>Edited for: @rozina18._</h3>
+                <a class="dm-button" href="https://www.instagram.com/laiv.erse/" target="_blank">DM for edit ✨</a>
+            </div>
+        </div>
+
+        <!-- Video Sample 2 -->
+        <div class="video-card">
+            <video controls>
+                <source src="@thounaojam_karina2.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+            <div class="video-info">
+                <h3>Edited for: @thounaojam_karina2</h3>
+                <a class="dm-button" href="https://www.instagram.com/laiv.erse/" target="_blank">DM for edit ✨</a>
+            </div>
+        </div>
+
+        <!-- Many more edits message -->
+        <div class="more-edits">
+             Many more edits to come... stay tuned! 
+        </div>
+
+    </section>
+
+    <footer>
+        <strong>Laiv.erse</strong>  Follow me on <a href="https://www.instagram.com/laiv.erse/" target="_blank">Instagram</a> ✨
+    </footer>
+
+</body>
+</html>
